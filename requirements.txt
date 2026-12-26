@@ -1,0 +1,3 @@
+numpy
+Pillow
+pymupdf   # 可选：仅校验 PDF 用
