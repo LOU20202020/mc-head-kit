@@ -1,6 +1,6 @@
-# mc-head-kit
+# MC 3D 头像（名字牌 + 投影）生成手册
 
-把 Minecraft 正版账号的皮肤，渲染成「等轴 3D 头颅 + 头顶名字牌 + 双层投影」的透明 PNG。
+`mc-head-kit` — 把 Minecraft 正版账号的皮肤，渲染成「等轴 3D 头颅 + 头顶名字牌 + 双层投影」的透明 PNG。
 
 ![效果图](examples/banner-1280.png)
 
